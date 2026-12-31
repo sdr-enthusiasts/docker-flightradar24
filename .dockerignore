@@ -8,3 +8,13 @@ README.md
 source-stubs
 .pre-commit-config.yaml
 .envrc
+
+# Nix dev shell, direnv and local tooling
+flake.nix
+flake.lock
+.dictionary.txt
+renovate.json
+
+# Documentation and licensing
+*.md
+*.MD
